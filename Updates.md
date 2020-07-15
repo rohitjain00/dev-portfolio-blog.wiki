@@ -1,3 +1,8 @@
+## 0.1.5
+1. Integrated Disqus Comments.
+2. Categorization.
+3. SEO improved.
+
 ## 0.1.4
 1. Added one liner on empty blog list.
 2. Added themes and to switch between them.
